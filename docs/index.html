@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0b0a">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>Which one is π? · A mathematical short film</title>
+  <meta name="description" content="Two golden curves, one tiny difference. Watch a 30-second animation of π and 22/7 and download the full-resolution video.">
+  <link rel="canonical" href="https://thepeeps191.github.io/pianimreel1/">
+  <meta property="og:type" content="video.other">
+  <meta property="og:url" content="https://thepeeps191.github.io/pianimreel1/">
+  <meta property="og:title" content="Which one is π?">
+  <meta property="og:description" content="One curve is drawn with π, the other with 22/7. Can you spot the difference?">
+  <meta property="og:image" content="https://thepeeps191.github.io/pianimreel1/poster.jpg">
+  <meta property="og:image:alt" content="A fine golden rosette traced by two rotating arms">
+  <meta property="og:video" content="https://thepeeps191.github.io/pianimreel1/Which-One-Is-Pi-Zoom.mp4">
+  <meta property="og:video:type" content="video/mp4">
+  <meta property="og:video:width" content="1080">
+  <meta property="og:video:height" content="1920">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9'/%3E%3Ctext x='8' y='30' fill='%23ffda91' font-size='36'%3E%CF%80%3C/text%3E%3C/svg%3E">
+  <style>
+    *{box-sizing:border-box}
+    :root{color-scheme:dark;--gold:#ffda91;--ink:#fff8eb}
+    body{margin:0;background:#0b0b0a;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    main{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:24px 5vw}
+    .hero{display:grid;width:min(100%,1000px);align-items:center;grid-template-columns:1fr auto;column-gap:clamp(30px,7vw,120px);grid-template-areas:"title film" "action film"}
+    header{grid-area:title;align-self:end}
+    .label{display:flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.17em;text-transform:uppercase;font-weight:600;color:var(--gold);margin:0 0 28px}
+    .label:before{content:"";width:35px;height:1px;background:currentColor}
+    h1{font-family:Baskerville,"Times New Roman",serif;font-weight:400;letter-spacing:-.05em;font-size:clamp(54px,6.5vw,94px);line-height:1.05;margin:0}
+    em{font-family:Georgia,serif;font-weight:400;color:var(--gold)}
+    .lead{font-size:clamp(17px,1.4vw,20px);line-height:1.55;color:#c9c5bc;max-width:34ch;margin:22px 0 34px;text-wrap:pretty}
+    .action{grid-area:action;align-self:start}
+    .download{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--gold);color:#201708;text-decoration:none;font-size:17px;font-weight:600;min-height:56px;border-radius:100px;padding:0 27px;transition:transform .18s ease,background .18s ease}
+    .download:hover{background:#ffe7b8;transform:translateY(-2px)}
+    .download:active{transform:scale(.98)}
+    .spec{font-size:14px;letter-spacing:.015em;line-height:1.5;margin:18px 0 0;color:#b6b2a9}
+    .skip{position:fixed;top:8px;left:8px;background:#fff;color:#111;padding:14px;z-index:5;transform:translateY(-150%)}
+    .skip:focus{transform:none}
+    :focus-visible{outline:3px solid #fff;outline-offset:5px}
+    video{display:block;grid-area:film;background:#000;width:min(38vw,45svh,430px);height:auto;aspect-ratio:9/16;object-fit:contain;border-radius:18px;box-shadow:0 0 0 1px #36322a,0 25px 75px #0008}
+    @media(prefers-reduced-motion:no-preference){
+      [data-enter]{animation:enter .52s ease-out both}
+      @keyframes enter{from{opacity:.35;transform:translateY(6px)}to{opacity:1;transform:none}}
+    }
+    @media(prefers-reduced-motion:reduce){.download{transition:none}}
+    @media(max-width:760px) and (orientation:portrait), (max-width:540px){
+      main{padding:max(14px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom))}
+      .hero{grid-template-columns:1fr;grid-template-areas:"title" "film" "action";justify-items:center;gap:clamp(12px,2svh,20px);text-align:center}
+      .label,.lead{display:none}
+      h1{font-size:clamp(34px,10.3vw,52px)}
+      video,.action{width:min(100%,max(222px,calc((100svh - 220px) * .5625)),430px)}
+      video{border-radius:14px}
+      .download{width:100%;min-height:50px}
+      .spec{font-size:13px;margin:10px 0 0}
+    }
+    @media(max-height:540px) and (min-width:541px){
+      main{padding:14px 5vw}
+      .hero{width:min(100%,720px);column-gap:22px}
+      .label{display:none}
+      h1{font-size:clamp(36px,6.3vw,60px)}
+      .lead{font-size:16px;margin:14px 0 18px}
+      .spec{font-size:13px;margin-top:12px}
+      video{width:calc((100svh - 36px)*.5625)}
+    }
+  </style>
+</head>
+<body>
+  <a href="#player" class="skip">Skip to the video</a>
+  <main>
+    <section class="hero" aria-labelledby="title" data-enter>
+      <header>
+        <p class="label">A 30-second math film</p>
+        <h1 id="title">Which one is <em>π</em>?</h1>
+        <p class="lead">One curve uses π. The other uses 22/7. Watch the red dots as the arms turn.</p>
+      </header>
+      <video id="player" controls playsinline preload="metadata" poster="poster.jpg" width="1080" height="1920"
+             aria-label="Which one is pi? A 30-second math animation with instrumental music" src="Which-One-Is-Pi-Zoom.mp4">
+        Your browser cannot play this video. Use the download button to save the MP4.
+      </video>
+      <div class="action">
+        <a class="download" href="Which-One-Is-Pi-Zoom.mp4" download="Which-One-Is-Pi-Zoom.mp4">
+          <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+          Download MP4
+        </a>
+        <p class="spec">1080 × 1920 &nbsp;·&nbsp; 60 fps &nbsp;·&nbsp; 36.4 MB</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

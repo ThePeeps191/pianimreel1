@@ -1,0 +1,13 @@
+.DS_Store
+.taste-skill/
+.venv/
+__pycache__/
+*.py[cod]
+work/venv/
+work/previews/
+work/*.bak
+work/check.jpg
+work/zoom-check.png
+work/picture.mp4
+references/
+/*.mp4
